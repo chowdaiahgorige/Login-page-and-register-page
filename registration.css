@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: blue;
+}
+.register{
+    height: 85vh;
+    width: 39vw;
+    text-align: center;
+    background-color: aliceblue;
+    box-shadow: 2px 3px 3px white;
+    margin-top: 30px;
+    border-radius: 30px;
+    
+}
+.register h1{
+    padding-top:20px
+}
+.register p{
+    color: gray;
+    padding-bottom: 10px;
+}
+.form input{
+    padding:10px;
+    width: 60vh;
+    margin:10px
+
+}
+.form button{
+    width: 30vw;
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 3px;
+    margin-bottom: 10px;
+}
+.form button:hover{
+  background-color:lightblue;
+  color: black;
+}
+.register h2{
+    margin-top: 20px;
+}
+.login{
+
+    width: 40vw;
+    height: 45vh;
+    text-align: center;
+    background-color: white;
+    padding: 20px;
+    margin: 40px;
+    border-radius: 20px;
+
+}
+.register h3{
+    color:red
+}
